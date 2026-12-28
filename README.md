@@ -4,7 +4,7 @@
 
 ### An AI agent skill for messages that start from the reader — and land one clear next step.
 
-[![Agent Skill](https://img.shields.io/badge/agent_skill-003-blueviolet?style=for-the-badge)](skills/003-audience-first-drafting/SKILL.md)
+[![Agent Skill](https://img.shields.io/badge/agent_skill-audience_first_drafting-blueviolet?style=for-the-badge)](skills/audience-first-drafting/SKILL.md)
 [![Category](https://img.shields.io/badge/category-writing-success?style=for-the-badge)](#what-this-skill-does)
 [![Series](https://img.shields.io/badge/series-1_repo_1_skill-orange?style=for-the-badge)](#the-daily-series)
 [![Last Commit](https://img.shields.io/github/last-commit/baron23324458/agent-skill-audience-first-drafting?style=for-the-badge&color=orange)](https://github.com/baron23324458/agent-skill-audience-first-drafting/commits/main)
@@ -32,7 +32,7 @@ need to be understood on the first skim and acted on without a follow-up.
 
 ## 🚀 How to Use
 
-1. Open [`skills/003-audience-first-drafting/SKILL.md`](skills/003-audience-first-drafting/SKILL.md).
+1. Open [`skills/audience-first-drafting/SKILL.md`](skills/audience-first-drafting/SKILL.md).
 2. Drop that folder into your agent's skills directory, **or** paste the
    `SKILL.md` contents into your agent's instructions/context.
 3. Ask for a draft — triggers include *"write an email to…"*, *"make this
@@ -49,11 +49,11 @@ need to be understood on the first skim and acted on without a follow-up.
 7. **Cut pass**, then read it back as the reader.
 
 Full instructions, guardrails, examples, and the quality checklist live in
-[`SKILL.md`](skills/003-audience-first-drafting/SKILL.md).
+[`SKILL.md`](skills/audience-first-drafting/SKILL.md).
 
 ## 🗓️ The Daily Series
 
-This repository is **day 3** of a daily series by
+This repository is part of a daily series by
 [@baron23324458](https://github.com/baron23324458):
 
 > **One new repository + one new agent skill, every day. No duplicates.**
@@ -61,13 +61,13 @@ This repository is **day 3** of a daily series by
 Each skill gets its own repository so it can be starred, forked, and used
 independently. The series registry lives in
 [`catalog.json`](https://github.com/baron23324458/agent-skills-daily/blob/main/catalog.json)
-in the day-1 repository, so no skill is ever repeated.
+in the agent-skills-daily repository, so no skill is ever repeated.
 
-| Day | Date | Skill | Repository |
-|-----|------|-------|------------|
-| 001 | 2026-12-22 | Evidence-First Research | [agent-skills-daily](https://github.com/baron23324458/agent-skills-daily) |
-| 002 | 2026-12-23 | Repro-First Debugging | [agent-skill-repro-first-debugging](https://github.com/baron23324458/agent-skill-repro-first-debugging) |
-| 003 | 2026-12-24 | Audience-First Drafting | This repo |
+| Date | Skill | Repository |
+|------|-------|------------|
+| 2026-12-22 | Evidence-First Research | [agent-skills-daily](https://github.com/baron23324458/agent-skills-daily) |
+| 2026-12-23 | Repro-First Debugging | [agent-skill-repro-first-debugging](https://github.com/baron23324458/agent-skill-repro-first-debugging) |
+| 2026-12-24 | Audience-First Drafting | This repo |
 
 ## 🤝 Contributing
 
